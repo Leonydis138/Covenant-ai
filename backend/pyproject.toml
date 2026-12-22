@@ -32,7 +32,7 @@ z3-solver = "^4.12.5"
 web3 = "^6.15.1"
 httpx = "^0.26.0"
 orjson = "^3.9.13"
-strawberry-graphql = {extras = ["fastapi"], version = "^0.219.0"}
+strawberry-graphql = {extras = ["fastapi"], version = ">=0.219,<0.328"}
 grpcio = "^1.60.0"
 sentry-sdk = {extras = ["fastapi"], version = "^1.40.0"}
 structlog = "^24.1.0"
