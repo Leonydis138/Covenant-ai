@@ -132,7 +132,7 @@ qrcode==7.4.2
 
 # PDF Generation
 reportlab==4.0.9
-weasyprint==60.2
+weasyprint==70.0
 
 # Email
 fastapi-mail==1.4.1
