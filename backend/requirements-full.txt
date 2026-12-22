@@ -237,7 +237,7 @@ temporalio==1.5.1
 prefect==2.16.1
 
 # Geospatial
-geopy==2.4.1
+geopy==2.5.0
 shapely==2.0.2
 
 # Financial & Crypto
