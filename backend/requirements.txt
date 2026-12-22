@@ -105,7 +105,7 @@ factory-boy==3.3.0
 locust==2.20.1
 
 # Code Quality & Linting
-black==24.1.1
+black==26.10.1
 ruff==0.1.15
 mypy==1.8.0
 bandit==1.7.6
